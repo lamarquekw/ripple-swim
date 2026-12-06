@@ -1,0 +1,83 @@
+/* Ripple Swim School — design tokens (aqua / sand / coral), phone-first. Components style themselves with CSS modules using these. */
+:root {
+  --radius: 10px;
+  --radius-sm: 8px;
+  --radius-xs: 6px;
+  --radius-lg: 14px;
+
+  --background: #eef9fb;
+  --foreground: #0f2a3a;
+  --card: #ffffff;
+  --ink: #0f2a3a;
+  --primary: #0e9fc0;
+  --primary-strong: #0a7f9b;
+  --primary-foreground: #ffffff;
+  --secondary: #d9f3f8;
+  --secondary-foreground: #0a6f87;
+  --muted: #e3f3f7;
+  --muted-foreground: #5f7d8c;
+  --accent: #d9f3f8;
+  --border: #d5e9ef;
+  --input: #c6e1e9;
+  --ring: #0e9fc0;
+  --destructive: #d1495b;
+  --coral: #ff7a59;
+  --coral-strong: #e8603f;
+  --coral-soft: #fff3ee;
+  --sand: #f7ead3;
+  --sand-foreground: #8a5a14;
+  --success: #1f8a59;
+  --success-bg: #e1f5ec;
+  --warning: #b05e00;
+  --warning-bg: #fff1e0;
+
+  --shadow-xs: 0 1px 2px 0 rgb(10 60 80 / 0.06);
+  --shadow-sm: 0 1px 3px 0 rgb(10 60 80 / 0.1), 0 1px 2px -1px rgb(10 60 80 / 0.1);
+  --shadow-lg: 0 10px 20px -3px rgb(10 60 80 / 0.18), 0 4px 6px -4px rgb(10 60 80 / 0.1);
+  --focus: 0 0 0 3px rgb(14 159 192 / 0.45);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --app-width: 480px;
+  --site-width: 1160px;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--foreground);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+/* booking checkout: on wide screens it sits in a phone-width column over the deep-water backdrop */
+.bookShell { min-height: 100dvh; }
+@media (min-width: 560px) {
+  .bookShell { background: radial-gradient(circle at 50% 10%, #1d5f78, #0b2533 70%) fixed; }
+}
+/* marketing pages: centred content up to --site-width */
+.container { width: 100%; max-width: var(--site-width); margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+@media (min-width: 768px) { .container { padding-left: 32px; padding-right: 32px; } }
+/* the app column: full width on phones, a phone-width column on bigger screens */
+.app { max-width: var(--app-width); min-height: 100dvh; margin: 0 auto; background: var(--background); }
+@media (min-width: 560px) { .app { box-shadow: 0 0 0 1px rgb(255 255 255 / 0.06), 0 30px 80px rgb(0 0 0 / 0.35); } }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+:focus-visible { outline: none; box-shadow: var(--focus); }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.tabular { font-variant-numeric: tabular-nums; }
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--ink); color: #fff; text-decoration: none; }
+.skip-link:focus { top: 12px; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

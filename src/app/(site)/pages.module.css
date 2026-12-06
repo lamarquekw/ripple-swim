@@ -1,0 +1,34 @@
+/* shared layout helpers for the inner website pages */
+.jump { margin-bottom: 16px; }
+.jumpLink { text-decoration: none; }
+.groupList { display: grid; gap: 14px; grid-template-columns: 1fr; }
+.small { margin-top: 14px; font-size: 13px; color: var(--muted-foreground); line-height: 1.5; }
+.split { display: grid; gap: 20px; grid-template-columns: 1fr; align-items: start; }
+.stack { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.card { padding: 20px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-xs); }
+.card h3 { font-size: 16px; font-weight: 600; margin-bottom: 10px; }
+.priceTable { width: 100%; border-collapse: collapse; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.priceTable th, .priceTable td { padding: 12px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+.priceTable thead th { font-size: 13px; color: var(--muted-foreground); font-weight: 500; }
+.priceTable td:last-child, .priceTable th:last-child { text-align: right; }
+.priceTable tr:last-child td { border-bottom: 0; }
+.priceTable .season { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
+.priceTable .season svg { width: 16px; height: 16px; color: var(--primary); }
+.list { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: 14.5px; line-height: 1.5; }
+.facts { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; margin: 0; }
+.facts div { background: var(--muted); border-radius: var(--radius); padding: 12px; }
+.facts dt { font-size: 12.5px; color: var(--muted-foreground); }
+.facts dd { margin: 2px 0 0; font-size: 16px; font-weight: 600; }
+.faqGroup h2 { font-size: 18px; font-weight: 600; margin: 8px 0 10px; }
+.contactList { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.contactList li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: start; }
+.contactList .ic { width: 40px; height: 40px; border-radius: var(--radius-sm); background: var(--secondary); color: var(--secondary-foreground); display: grid; place-items: center; }
+.contactList .ic svg { width: 18px; height: 18px; }
+.contactList b { display: block; font-size: 13px; font-weight: 500; color: var(--muted-foreground); }
+.contactList span, .contactList address { font-style: normal; font-size: 15px; user-select: text; }
+.hours { margin: 0; display: grid; gap: 6px; font-size: 15px; }
+.hours div { display: flex; justify-content: space-between; gap: 16px; }
+.hours dd { margin: 0; font-variant-numeric: tabular-nums; }
+@media (min-width: 760px) { .groupList { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { .split { grid-template-columns: 1.15fr 1fr; gap: 28px; } }
+@media (min-width: 1100px) { .groupList { grid-template-columns: repeat(3, 1fr); } }

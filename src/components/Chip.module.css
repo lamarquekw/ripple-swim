@@ -1,0 +1,33 @@
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  border: 1px solid transparent; border-radius: var(--radius-xs);
+  font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1.2;
+}
+.chip svg { width: 14px; height: 14px; flex: none; }
+.sm { padding: 3px 8px; font-size: 12px; }
+.md { padding: 8px 14px; font-size: 14px; border-radius: 999px; }
+
+.neutral { background: var(--card); border-color: var(--border); color: var(--foreground); }
+.neutral svg { color: var(--muted-foreground); }
+.aqua { background: var(--secondary); color: var(--secondary-foreground); }
+.sand { background: var(--sand); color: var(--sand-foreground); font-weight: 600; }
+.coral { background: #ffe8df; color: #c2492a; }
+.success { background: var(--success-bg); color: var(--success); }
+.warning { background: var(--warning-bg); color: var(--warning); border-color: rgb(176 94 0 / 0.25); }
+.muted { background: transparent; border-color: var(--border); color: var(--muted-foreground); }
+.ink { background: var(--ink); color: #fff; }
+.strike { text-decoration: line-through; }
+
+/* selectable chips: big enough for a thumb */
+.toggle { min-height: 44px; cursor: pointer; background: var(--card); border-color: var(--border); color: var(--foreground); box-shadow: var(--shadow-xs); }
+.toggle:hover { background: var(--accent); }
+.toggle.selected { background: var(--ink); border-color: var(--ink); color: #fff; }
+.toggle.selected svg { color: #fff; }
+.toggle:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+.fill > * { flex: 1 1 0; min-width: 0; justify-content: center; }
+.stacked { flex-direction: column; gap: 2px; padding-top: 10px; padding-bottom: 10px; border-radius: var(--radius); white-space: normal; text-align: center; }
+.main { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+.sub { font-size: 11.5px; font-weight: 400; color: var(--muted-foreground); line-height: 1.3; }
+.selected .sub { color: rgb(255 255 255 / 0.8); }

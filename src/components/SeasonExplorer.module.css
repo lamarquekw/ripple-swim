@@ -1,0 +1,5 @@
+.explorer { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.badge { position: absolute; left: 10px; top: 10px; z-index: 3; padding: 6px 10px; border-radius: var(--radius-sm); background: rgb(255 255 255 / 0.9); backdrop-filter: blur(8px); border: 1px solid var(--border); box-shadow: var(--shadow-sm); font-size: 12px; color: var(--muted-foreground); }
+.badge b { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--foreground); }
+.badge svg { width: 15px; height: 15px; }
+.hint { position: absolute; right: 10px; bottom: 10px; z-index: 3; padding: 3px 8px; border-radius: var(--radius-xs); background: rgb(255 255 255 / 0.88); border: 1px solid var(--border); font-size: 12px; font-weight: 500; pointer-events: none; }

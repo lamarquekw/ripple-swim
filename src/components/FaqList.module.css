@@ -1,0 +1,8 @@
+.list { display: flex; flex-direction: column; gap: 8px; }
+.item { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-xs); }
+.item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 12px 16px; font-size: 15px; font-weight: 500; border-radius: var(--radius); }
+.item summary::-webkit-details-marker { display: none; }
+.item summary:hover { background: var(--accent); }
+.item summary svg { width: 18px; height: 18px; flex: none; color: var(--muted-foreground); transition: transform 0.2s var(--ease); }
+.item[open] summary svg { transform: rotate(180deg); }
+.item p { padding: 0 16px 16px; font-size: 14.5px; line-height: 1.6; color: var(--muted-foreground); max-width: 70ch; }

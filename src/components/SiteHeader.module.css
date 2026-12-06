@@ -1,0 +1,30 @@
+.header { position: sticky; top: 0; z-index: 50; background: color-mix(in oklab, var(--background) 90%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding-top: env(safe-area-inset-top); }
+.bar { display: flex; align-items: center; gap: 16px; height: 64px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; line-height: 1.1; text-decoration: none; color: var(--foreground); }
+.logo small { display: block; font-size: 12px; font-weight: 400; color: var(--muted-foreground); }
+.mark { width: 36px; height: 36px; border-radius: var(--radius-sm); background: var(--primary); color: #fff; display: grid; place-items: center; flex: none; }
+.mark svg { width: 20px; height: 20px; }
+.nav { display: none; gap: 4px; margin-left: 16px; }
+.nav a { padding: 8px 12px; border-radius: var(--radius-sm); font-size: 14.5px; font-weight: 500; color: var(--muted-foreground); text-decoration: none; }
+.nav a:hover { background: var(--accent); color: var(--foreground); }
+.nav a[aria-current='page'] { color: var(--foreground); background: var(--secondary); }
+.actions { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.book { height: 40px !important; padding: 0 16px !important; font-size: 14px !important; }
+.menuBtn { width: 44px; height: 44px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--card); display: grid; place-items: center; color: var(--foreground); }
+.menuBtn svg { width: 20px; height: 20px; }
+
+.sheet { position: absolute; left: 0; right: 0; top: 100%; z-index: 2; background: var(--background); border-bottom: 1px solid var(--border); box-shadow: var(--shadow-lg); transform-origin: top; animation: drop 0.2s var(--ease); }
+.sheet[hidden] { display: none; }
+.sheet nav { display: flex; flex-direction: column; gap: 2px; padding-top: 8px; padding-bottom: 16px; }
+.sheet nav a:not([class]) { display: flex; align-items: center; min-height: 48px; padding: 0 12px; border-radius: var(--radius-sm); font-size: 16px; font-weight: 500; text-decoration: none; color: var(--foreground); }
+.sheet nav a:not([class])[aria-current='page'] { background: var(--secondary); }
+.sheet nav > :last-child { margin-top: 10px; }
+@keyframes drop { from { opacity: 0; transform: scaleY(0.96); } }
+/* the header's backdrop-filter makes it the containing block, so size the scrim to the screen explicitly */
+.scrim { position: absolute; left: 0; right: 0; top: 100%; height: 100dvh; z-index: 1; border: 0; background: rgb(8 35 48 / 0.35); cursor: default; }
+
+@media (max-width: 340px) { .book { display: none !important; } }
+@media (min-width: 960px) {
+  .nav { display: flex; }
+  .menuBtn, .sheet, .scrim { display: none !important; }
+}

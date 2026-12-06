@@ -1,0 +1,13 @@
+.list { display: flex; flex-direction: column; gap: 8px; }
+.opt { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 12px 14px; text-align: left; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-xs); transition: border-color 0.15s, background 0.15s; }
+.opt:hover { background: var(--accent); }
+.opt:disabled { opacity: 0.5; cursor: not-allowed; background: var(--muted); }
+.on { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); background: #e9f8fb; }
+.leading { width: 38px; height: 38px; flex: none; display: grid; place-items: center; border-radius: var(--radius-sm); background: var(--muted); font-size: 12px; font-weight: 600; }
+.leading svg { width: 18px; height: 18px; }
+.text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.text b { font-size: 14.5px; font-weight: 500; display: flex; align-items: center; gap: 8px; }
+.text small { font-size: 12.5px; color: var(--muted-foreground); line-height: 1.4; }
+.radio { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 1px solid var(--input); display: grid; place-items: center; background: var(--card); }
+.on .radio { border-color: var(--primary); }
+.on .radio::after { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--primary); }

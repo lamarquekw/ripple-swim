@@ -1,0 +1,13 @@
+.sum, .kv { margin: 0; display: flex; flex-direction: column; font-variant-numeric: tabular-nums; }
+.sum { gap: 8px; font-size: 14px; }
+.sum div, .kv div { display: flex; justify-content: space-between; gap: 12px; }
+.sum dt { color: var(--muted-foreground); }
+.sum dd, .kv dd { margin: 0; text-align: right; }
+.disc dt, .disc dd { color: var(--success); font-weight: 500; }
+.tot { border-top: 1px solid var(--border); padding-top: 10px; font-size: 17px; font-weight: 600; }
+.tot dt { color: var(--foreground); }
+.kv div { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.kv div:first-child { padding-top: 0; }
+.kv div:last-child { border: 0; padding-bottom: 0; }
+.kv dt { color: var(--muted-foreground); }
+.kv dd { font-weight: 500; }

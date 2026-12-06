@@ -1,0 +1,15 @@
+.hero { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 28px 8px 4px; }
+.check { width: 72px; height: 72px; border-radius: 50%; background: #239a64; color: #fff; display: grid; place-items: center; margin-bottom: 8px; box-shadow: 0 10px 30px rgb(35 154 100 / 0.35); animation: pop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1); }
+.check svg { width: 36px; height: 36px; stroke-width: 3; }
+@keyframes pop { from { transform: scale(0.5); opacity: 0; } }
+.hero h1 { font-size: 24px; font-weight: 600; letter-spacing: -0.025em; }
+.hero p { color: var(--muted-foreground); font-size: 14px; line-height: 1.5; max-width: 32ch; }
+.hero b { color: var(--foreground); font-weight: 500; }
+.kids { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.kids li { display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: var(--radius); background: var(--muted); }
+.kids li > span:last-child { display: flex; flex-direction: column; gap: 2px; }
+.kids b { font-weight: 500; }
+.kids small { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted-foreground); }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--card); display: grid; place-items: center; font-size: 13px; font-weight: 600; flex: none; }
+.dates { margin: 0; padding-left: 22px; font-family: var(--font-mono); font-size: 13px; line-height: 1.8; user-select: text; }
+.copied { font-size: 13px; color: var(--success); }

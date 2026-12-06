@@ -1,0 +1,2 @@
+.form, .done { padding: 20px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.done { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }

@@ -1,0 +1,17 @@
+.poolHint { position: absolute; right: 10px; bottom: 10px; z-index: 3; padding: 3px 8px; border-radius: var(--radius-xs); background: rgb(255 255 255 / 0.9); border: 1px solid var(--border); font-size: 12px; font-weight: 500; pointer-events: none; }
+.note { font-size: 13.5px; color: var(--muted-foreground); border: 1px dashed var(--border); border-radius: var(--radius); padding: 12px; text-align: center; }
+.price { color: var(--foreground); font-weight: 500; font-variant-numeric: tabular-nums; }
+.anchor { scroll-margin-top: 330px; }
+.list { display: flex; flex-direction: column; gap: 12px; }
+.lines { display: flex; flex-direction: column; }
+.line { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.line:first-child { padding-top: 0; }
+.line:last-child { border: 0; padding-bottom: 0; }
+.line > span { display: flex; flex-direction: column; gap: 2px; }
+.line small { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted-foreground); }
+.line b { font-weight: 500; font-variant-numeric: tabular-nums; }
+.saved { font-size: 13.5px; color: var(--muted-foreground); }
+.saved b { color: var(--success); }
+.summary { display: flex; flex-wrap: wrap; gap: 6px; }
+.cardFields { display: flex; flex-direction: column; gap: 16px; padding-top: 4px; }
+.demo { align-self: flex-start; }

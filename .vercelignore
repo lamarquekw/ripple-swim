@@ -1,0 +1,5 @@
+# Only the Next.js site is deployed; the claude.ai artifact build stays local.
+artifact/
+artifact-dist/
+.next/
+node_modules/

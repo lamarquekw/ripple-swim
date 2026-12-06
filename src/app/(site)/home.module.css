@@ -1,0 +1,31 @@
+.hero { padding: 28px 0 8px; background: radial-gradient(1200px 400px at 80% -10%, #c9efff 0%, transparent 60%); }
+.heroGrid { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; }
+.heroText { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.heroText h1 { font-size: clamp(32px, 6vw, 56px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; max-width: 14ch; }
+.heroText p { font-size: 17px; line-height: 1.55; color: var(--muted-foreground); max-width: 48ch; }
+.heroActions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.proof { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; font-weight: 500; }
+.proof li { display: inline-flex; align-items: center; gap: 6px; }
+.proof svg { width: 18px; height: 18px; color: var(--primary); }
+.heroPool { min-width: 0; }
+
+.seasonGrid { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
+.howCard { padding: 20px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-xs); }
+.howCard h3 { font-size: 16px; font-weight: 600; margin-bottom: 14px; }
+.groupGrid { display: grid; gap: 12px; grid-template-columns: 1fr; }
+.note { margin-top: 12px; font-size: 13px; color: var(--muted-foreground); }
+.familyGrid { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: center; }
+.familyText { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.6; }
+.familyText b { font-weight: 600; }
+
+@media (min-width: 640px) { .groupGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px) {
+  .hero { padding: 56px 0 24px; }
+  .heroGrid { grid-template-columns: 1fr 1.1fr; gap: 40px; }
+  .seasonGrid { grid-template-columns: 1.3fr 1fr; }
+  .groupGrid { grid-template-columns: repeat(3, 1fr); }
+  .familyGrid { grid-template-columns: 1.2fr 1fr; gap: 32px; }
+  .howCard :global(ol) { grid-template-columns: 1fr !important; }
+  .howCard :global(ol li) { grid-template-columns: 32px 1fr !important; }
+}
+@media (min-width: 1100px) { .groupGrid { grid-template-columns: repeat(5, 1fr); } }

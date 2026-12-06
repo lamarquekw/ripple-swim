@@ -1,0 +1,17 @@
+.footer { margin-top: 64px; background: var(--ink); color: rgb(255 255 255 / 0.86); padding: 40px 0 calc(24px + env(safe-area-inset-bottom)); }
+.footer a { color: inherit; text-decoration: none; }
+.footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.grid { display: grid; gap: 28px; grid-template-columns: 1fr; }
+.footer h2 { font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: #fff; margin-bottom: 10px; }
+.about { display: flex; flex-direction: column; gap: 12px; }
+.about p { font-size: 14px; color: rgb(255 255 255 / 0.7); max-width: 40ch; }
+.about a span, .about a small { color: #fff; }
+.about a small { color: rgb(255 255 255 / 0.65) !important; }
+.footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 14px; }
+.footer address { font-style: normal; display: flex; flex-direction: column; gap: 4px; font-size: 14px; user-select: text; }
+.hours { margin: 0; display: grid; gap: 6px; font-size: 14px; }
+.hours div { display: flex; justify-content: space-between; gap: 16px; max-width: 240px; }
+.hours dd { margin: 0; color: rgb(255 255 255 / 0.7); font-variant-numeric: tabular-nums; }
+.legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 32px; padding-top: 16px; border-top: 1px solid rgb(255 255 255 / 0.12); font-size: 12.5px; color: rgb(255 255 255 / 0.55); }
+@media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 960px) { .grid { grid-template-columns: 1.6fr 1fr 1fr 1fr; } }
